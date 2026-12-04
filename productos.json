@@ -1,0 +1,76 @@
+[
+  {
+    "id": "corazon",
+    "titulo": "Corazón especiado",
+    "descripcion": "Vela en forma de corazón con detalles de naranja y canela.",
+    "precio": 17500,
+    "imagen": "img/corazon.jpg",
+    "alt": "Vela en forma de corazón con rodajas de naranja y ramas de canela"
+  },
+  {
+    "id": "duo",
+    "titulo": "Dúo Navidad",
+    "descripcion": "Dos velas en vasos cuadrados con figuras navideñas.",
+    "precio": 14500,
+    "imagen": "img/duo-navidad.jpg",
+    "alt": "Dos velas en vasos cuadrados decoradas con bastones navideños"
+  },
+  {
+    "id": "noche",
+    "titulo": "Noche dulce",
+    "descripcion": "Velas en vasos de vidrio con adornos inspirados en galletas.",
+    "precio": 12500,
+    "imagen": "img/noche-dulce.jpg",
+    "alt": "Velas encendidas en vasos con figuras de galletas"
+  },
+  {
+    "id": "latte",
+    "titulo": "Latte de canela",
+    "descripcion": "Vela en taza de vidrio con un diseño inspirado en un café con crema.",
+    "precio": 13800,
+    "imagen": "img/latte.jpg",
+    "alt": "Vela con apariencia de café con crema en una taza de vidrio"
+  },
+  {
+    "id": "cascanueces",
+    "titulo": "Cascanueces",
+    "descripcion": "Velas decorativas con figuras de cascanueces en blanco y dorado.",
+    "precio": 11500,
+    "imagen": "img/cascanueces.jpg",
+    "alt": "Dos velas blancas con forma de cascanueces, una con detalles dorados"
+  },
+  {
+    "id": "esferas",
+    "titulo": "Esferas de invierno",
+    "descripcion": "Velas redondas de color marfil con relieve acanalado y detalles dorados.",
+    "precio": 15800,
+    "imagen": "img/esferas.jpg",
+    "alt": "Dos velas redondas de color marfil con textura acanalada"
+  },
+  {
+    "id": "calabazas",
+    "titulo": "Otoño en casa",
+    "descripcion": "Velas en vaso con pequeñas calabazas de tonos otoñales.",
+    "precio": 14900,
+    "imagen": "img/calabazas.jpg",
+    "alt": "Velas en vasos decoradas con calabazas naranjas, blancas y grises"
+  },
+  {
+    "id": "tallada",
+    "titulo": "Llama de otoño",
+    "descripcion": "Vela tallada con capas curvas en blanco, amarillo y naranja.",
+    "precio": 18500,
+    "imagen": "img/tallada-ambiente.jpg",
+    "alt": "Vela tallada naranja y blanca sobre una base de madera",
+    "detalle": "img/tallada-detalle.jpg",
+    "altDetalle": "Vista frontal de la vela tallada sobre un fondo neutro"
+  },
+  {
+    "id": "regalo",
+    "titulo": "Regalo de Navidad",
+    "descripcion": "Vela en vaso con motivos navideños, presentada junto a una caja de regalo.",
+    "precio": 16200,
+    "imagen": "img/regalo.jpg",
+    "alt": "Vela en vaso con dibujos navideños junto a una caja con moño verde"
+  }
+]

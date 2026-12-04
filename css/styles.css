@@ -1,0 +1,340 @@
+/* 1. CONFIGURACIÓN GENERAL */
+
+:root {
+  --crema: #fbf6ee;
+  --arena: #f0e2d4;
+  --tinta: #342219;
+  --texto-secundario: #654b3e;
+  --cobre: #783b24;
+  --cobre-oscuro: #582714;
+  --borde: #e6d5c4;
+  --blanco: #ffffff;
+  --foco: #275c44;
+  --sombra: 0 4px 16px rgba(52, 34, 25, 0.08);
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.6;
+  color: var(--tinta);
+  background-color: var(--crema);
+}
+
+h1,
+h2,
+.header__logo {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--foco);
+  outline-offset: 3px;
+}
+
+/* 2. ENCABEZADO Y NAVEGACIÓN */
+
+.header {
+  background-color: var(--arena);
+  border-bottom: 1px solid var(--borde);
+}
+
+.header__logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.nav__list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+}
+
+.header .nav__link {
+  color: var(--tinta);
+  font-weight: 600;
+}
+
+.header .nav__link:hover {
+  color: var(--cobre);
+  text-decoration: underline;
+}
+
+.nav-toggle {
+  color: var(--cobre);
+  border-color: var(--cobre);
+}
+
+.header .nav__link--cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding-inline: 0.9rem;
+  border-radius: 999px;
+  background-color: var(--cobre);
+  color: var(--blanco);
+}
+
+.header .nav__link--cart:hover,
+.header .nav__link--cart:focus-visible {
+  background-color: var(--cobre-oscuro);
+  color: var(--blanco);
+}
+
+.carrito-contador {
+  font-weight: 700;
+}
+
+/* 3. PORTADA Y BOTONES */
+
+.hero {
+  background: linear-gradient(120deg, #f9ebdb, #ead0b8);
+}
+
+.hero__title {
+  font-size: clamp(2.25rem, 5vw, 4.25rem);
+  line-height: 1.12;
+  margin-bottom: 1rem;
+}
+
+.hero__subtitle {
+  max-width: 34rem;
+  font-size: 1.1rem;
+  color: var(--texto-secundario);
+}
+
+.foto-portada {
+  display: block;
+  width: 100%;
+  max-height: 32rem;
+  object-fit: cover;
+  border-radius: 1.25rem;
+  box-shadow: var(--sombra);
+}
+
+.btn.boton {
+  color: var(--blanco);
+  background-color: var(--cobre);
+  font-weight: 600;
+}
+
+.btn.boton:hover,
+.btn.boton:focus-visible {
+  color: var(--blanco);
+  background-color: var(--cobre-oscuro);
+}
+
+.btn.boton:disabled {
+  color: var(--blanco);
+  background-color: #66574f;
+}
+
+.hero__btn {
+  padding: 0.65rem 1.3rem;
+  border-radius: 999px;
+}
+
+/* 4. TÍTULOS DE LAS SECCIONES */
+
+.section-title {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  margin-bottom: 0.6rem;
+}
+
+.section-subtitle,
+.mensaje-productos {
+  color: var(--texto-secundario);
+}
+
+.productos .section-title,
+.productos .section-subtitle,
+.mensaje-productos,
+#resenas .section-title,
+#resenas .section-subtitle {
+  text-align: center;
+}
+
+/* 5. PRODUCTOS CON FLEXBOX */
+
+.productos__container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+/* La clase .card se agrega desde script.js al crear cada producto. */
+.productos__container .card {
+  flex: 0 0 calc((100% - 3.75rem) / 4);
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--borde);
+  border-radius: 0.85rem;
+  box-shadow: var(--sombra);
+}
+
+.productos__container .card-img-top {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.productos__container .card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.productos__container .card-body > p {
+  color: var(--cobre);
+  font-weight: 700;
+}
+
+.productos__container .card-body > button {
+  margin-top: auto;
+}
+
+.productos__container summary {
+  color: var(--cobre);
+  cursor: pointer;
+}
+
+/* 6. RESEÑAS CON CSS GRID */
+
+.resenas__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.card-resena {
+  padding: 1.25rem;
+  background-color: var(--blanco);
+  border-left: 4px solid var(--cobre);
+  border-radius: 0.75rem;
+  box-shadow: var(--sombra);
+}
+
+.card-resena__texto {
+  margin: 0;
+  color: var(--texto-secundario);
+  font-style: italic;
+}
+
+/* 7. FORMULARIO DE CONTACTO */
+
+.contacto {
+  background-color: var(--arena);
+}
+
+.contacto-contenido {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 2rem;
+}
+
+#formulario {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  background-color: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: 0.85rem;
+  box-shadow: var(--sombra);
+}
+
+#formulario .form-label {
+  font-weight: 600;
+}
+
+#formulario .form-control {
+  border-color: #ad9687;
+}
+
+#estado-formulario {
+  color: var(--texto-secundario);
+}
+
+/* 8. CARRITO */
+
+#lista-carrito {
+  --bs-list-group-border-color: var(--borde);
+}
+
+#lista-carrito .list-group-item {
+  color: var(--tinta);
+  background-color: var(--blanco);
+}
+
+#lista-carrito input[type="number"] {
+  max-width: 6rem;
+}
+
+#total {
+  color: var(--cobre);
+  font-size: 1.2rem;
+}
+
+#estado-carrito {
+  color: var(--texto-secundario);
+}
+
+/* 9. PIE DE PÁGINA */
+
+.footer {
+  background-color: var(--tinta);
+  color: var(--crema);
+  text-align: center;
+}
+
+.footer__content {
+  overflow-wrap: anywhere;
+}
+
+/* 10. DISEÑO RESPONSIVO */
+
+/* Dos tarjetas por fila en pantallas medianas. */
+@media (max-width: 991.98px) {
+  .productos__container .card {
+    flex-basis: calc((100% - 1.25rem) / 2);
+  }
+
+  .resenas__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Bootstrap abre y cierra el menú desplegable del index.html. */
+@media (max-width: 767.98px) {
+  .nav__list {
+    align-items: flex-start;
+    padding-top: 0.75rem;
+  }
+
+  .hero__content {
+    text-align: center;
+  }
+
+  .hero__subtitle {
+    margin-inline: auto;
+  }
+}
+
+/* Una columna para productos, reseñas y contacto en celulares. */
+@media (max-width: 600px) {
+  .productos__container .card {
+    flex-basis: 100%;
+  }
+
+  .resenas__grid,
+  .contacto-contenido {
+    grid-template-columns: 1fr;
+  }
+
+  .contacto-contenido {
+    gap: 1rem;
+  }
+}
